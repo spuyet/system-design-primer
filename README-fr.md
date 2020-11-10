@@ -64,10 +64,10 @@ Idéal pour les déplacements.
   <br/>
 </p>
 
-Jetez un oeil au dépôt voisin [**Défis interactifs de programmation**](https://github.com/donnemartin/interactive-coding-challenges), contentant une bibliothèque Anki supplémentaire:
+Jetez un oeil au dépôt voisin [**Défis interactifs de programmation**](https://github.com/donnemartin/interactive-coding-challenges), contenant un jeu de cartes Anki supplémentaire:
 
 
-* [Bibliothèque de programmation](https://github.com/donnemartin/interactive-coding-challenges/tree/master/anki_cards/Coding.apkg)
+* [Jeu de cartes de programmation](https://github.com/donnemartin/interactive-coding-challenges/tree/master/anki_cards/Coding.apkg)
 
 ## Contribuer
 
@@ -128,7 +128,7 @@ Lisez les [directives de contribution](CONTRIBUTING.md).
     * [Microservices](#microservices)
     * [Découverte de service](#service-discovery)
 * [Base de données](#database)
-    * [Systeme de Gestion Base de Données Relationel (SGBDR)](#relational-database-management-system-rdbms)
+    * [Système de Gestion de Base de Données Relationelle (SGBDR)](#relational-database-management-system-rdbms)
         * [Réplication principale-secondaire](#master-slave-replication)
         * [Réplication principale-principale](#master-master-replication)
         * [Féderation](#federation)
@@ -154,45 +154,45 @@ Lisez les [directives de contribution](CONTRIBUTING.md).
         * [Write-through](#write-through)
         * [Write-behind (write-back)](#write-behind-write-back)
         * [Refresh-ahead](#refresh-ahead)
-* [Asynchronism](#asynchronism)
+* [Asynchronisme](#asynchronism)
     * [File d'attente de messages](#message-queues)
     * [File d'attente de tâches](#task-queues)
-    * [Back pressure](#back-pressure)
+    * [Contre-pression](#back-pressure)
 * [Communication](#communication)
-    * [Transmission control protocol (TCP)](#transmission-control-protocol-tcp)
-    * [User datagram protocol (UDP)](#user-datagram-protocol-udp)
-    * [Remote procedure call (RPC)](#remote-procedure-call-rpc)
+    * [Protocole de contrôle de transmissions (TCP)](#transmission-control-protocol-tcp)
+    * [Protocole de diagramme utilisateur (UDP)](#user-datagram-protocol-udp)
+    * [Appel de procédure à distance (RPC)](#remote-procedure-call-rpc)
     * [Representational state transfer (REST)](#representational-state-transfer-rest)
 * [Securité](#security)
 * [Appendice](#appendix)
-    * [Powers of two table](#powers-of-two-table)
-    * [Latency numbers every programmer should know](#latency-numbers-every-programmer-should-know)
-    * [Additional system design interview questions](#additional-system-design-interview-questions)
-    * [Real world architectures](#real-world-architectures)
-    * [Company architectures](#company-architectures)
-    * [Company engineering blogs](#company-engineering-blogs)
-* [Under development](#under-development)
+    * [Tableau Puissance de deux](#powers-of-two-table)
+    * [Les chiffres de latence que chaque programmeur devrait connaître](#latency-numbers-every-programmer-should-know)
+    * [Questions d'entretien supplémentaires sur la conception de système](#additional-system-design-interview-questions)
+    * [Architectures du monde réel](#real-world-architectures)
+    * [Architectures en entreprise](#company-architectures)
+    * [Blogs d'ingénierie de quelques entreprises](#company-engineering-blogs)
+* [En cours](#under-development)
 * [Crédits](#credits)
 * [Contact info](#contact-info)
-* [License](#license)
+* [Licence](#license)
 
-## Study guide
+## Guide
 
-> Suggested topics to review based on your interview timeline (short, medium, long).
+> Suggestion de sujets à revoir basée sur votre chronologie d'entretien (courte, moyenne, longue).
 
 ![Imgur](http://i.imgur.com/OfVllex.png)
 
-**Q: For interviews, do I need to know everything here?**
+**Q: Pour les entretiens, dois-je savoir tout ce qu'il y a dans ce guide?**
 
-**A: No, you don't need to know everything here to prepare for the interview**.
+**A: Non, il n'est pas nécessaire de savoir tout ce qu'il y a dans ce guide pour se préparer aux entretiens**.
 
-What you are asked in an interview depends on variables such as:
+Les questions auxquelles il faut s'attendre dépendent de plusieurs variables telles que : 
 
-* How much experience you have
-* What your technical background is
-* What positions you are interviewing for
-* Which companies you are interviewing with
-* Luck
+* Votre expérience
+* Votre compétence technique
+* Le poste que vous visez en entretien
+* L'entreprise pour laquelle vous passez votre entretien
+* La chance
 
 More experienced candidates are generally expected to know more about system design.  Architects or team leads might be expected to know more than individual contributors.  Top tech companies are likely to have one or more design interview rounds.
 
