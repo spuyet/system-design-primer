@@ -194,23 +194,23 @@ Les questions auxquelles il faut s'attendre dépendent de plusieurs variables te
 * L'entreprise pour laquelle vous passez votre entretien
 * La chance
 
-More experienced candidates are generally expected to know more about system design.  Architects or team leads might be expected to know more than individual contributors.  Top tech companies are likely to have one or more design interview rounds.
+On s'attend à ce que les candidats plus expérimentés aient une plus grande connaissance sur la conception de système, d'autant plus s'ils ont le rôle d'architecte ou team lead. Il est fort probable que les plus grandes entreprises technologiques fassent passer un ou plusieurs tours d'entretiens sur la conception de système.
 
-Start broad and go deeper in a few areas.  It helps to know a little about various key system design topics.  Adjust the following guide based on your timeline, experience, what positions you are interviewing for, and which companies you are interviewing with.
+Commencez par avoir une approche générale qui couvre un large spectre avant d'approfondir sur quelques domaines. Ça aide d'avoir un peu de connaissance sur les différents sujets clés de conception de système. Vous pouvez ajuster ce guide à votre préparation en se basant sur votre chronologie d'entretien, votre expérience, le(s) poste(s) que vous visez et dans quelles entreprises.
 
-* **Short timeline** - Aim for **breadth** with system design topics.  Practice by solving **some** interview questions.
-* **Medium timeline** - Aim for **breadth** and **some depth** with system design topics.  Practice by solving **many** interview questions.
-* **Long timeline** - Aim for **breadth** and **more depth** with system design topics.  Practice by solving **most** interview questions.
+* **Préparation courte** - Viser **large** sur les sujets de conception de système. Pratiquer en résolvant **quelques** questions d'entretien.
+* **Préparation moyenne** - Viser **large** et **approfondir un peu** sur les sujets de conception de système. Pratiquer en résolvant **beaucoup** de questions d'entretien.
+* **Préparation longue** - Viser **large** et **appronfondir le plus possible** sur les sujets de conception de système. Pratiquer en résolvant **la plupart** des questions d'entretien.
 
-| | Short | Medium | Long |
+| | Court | Moyen | Long |
 |---|---|---|---|
-| Read through the [System design topics](#index-of-system-design-topics) to get a broad understanding of how systems work | :+1: | :+1: | :+1: |
-| Read through a few articles in the [Company engineering blogs](#company-engineering-blogs) for the companies you are interviewing with | :+1: | :+1: | :+1: |
-| Read through a few [Real world architectures](#real-world-architectures) | :+1: | :+1: | :+1: |
-| Review [How to approach a system design interview question](#how-to-approach-a-system-design-interview-question) | :+1: | :+1: | :+1: |
-| Work through [System design interview questions with solutions](#system-design-interview-questions-with-solutions) | Some | Many | Most |
-| Work through [Object-oriented design interview questions with solutions](#object-oriented-design-interview-questions-with-solutions) | Some | Many | Most |
-| Review [Additional system design interview questions](#additional-system-design-interview-questions) | Some | Many | Most |
+| Lire les [Sujets sur conception de système](#index-of-system-design-topics) pour avoir une connaissance large sur comment marchent les systèmes | :+1: | :+1: | :+1: |
+| Lire quelques articles sur les [blogs techniques](#company-engineering-blogs) des entreprises où sont prévus les entretiens | :+1: | :+1: | :+1: |
+| Lire les [Architectures du monde réel](#real-world-architectures) | :+1: | :+1: | :+1: |
+| Revoir [Comment approcher une question d'entretien sur la conception de système](#how-to-approach-a-system-design-interview-question) | :+1: | :+1: | :+1: |
+| Pratiquer [Questions d'entretien sur la conception de système avec les solutions](#system-design-interview-questions-with-solutions) | Some | Many | Most |
+| Pratiquer [Questions d'entretien la conception orientée objet avec les solutions](#object-oriented-design-interview-questions-with-solutions) | Some | Many | Most |
+| Revoir [Questions supplémentaires sur la conception de système](#additional-system-design-interview-questions) | Some | Many | Most |
 
 ## How to approach a system design interview question
 
