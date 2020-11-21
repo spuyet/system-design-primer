@@ -212,73 +212,73 @@ Commencez par avoir une approche générale qui couvre un large spectre avant d'
 | Pratiquer [Questions d'entretien la conception orientée objet avec les solutions](#object-oriented-design-interview-questions-with-solutions) | Some | Many | Most |
 | Revoir [Questions supplémentaires sur la conception de système](#additional-system-design-interview-questions) | Some | Many | Most |
 
-## How to approach a system design interview question
+## Comment approcher une question d'entretien sur la conception de système
 
-> How to tackle a system design interview question.
+> Comment aborder une question d'entretien sur la conception de système.
 
-The system design interview is an **open-ended conversation**.  You are expected to lead it.
+L'entretien sur la conception de système est une **conversation ouverte**. On attend de vous que vous la meniez.
 
-You can use the following steps to guide the discussion.  To help solidify this process, work through the [System design interview questions with solutions](#system-design-interview-questions-with-solutions) section using the following steps.
+Vous pouvez utiliser les étapes suivantes pour mener la discussion. Pour vous habituer au processus et vous y imprégner, pratiquez les [Questions d'entretien sur la conception de système avec solutions](#system-design-interview-questions-with-solutions) comme suit.
 
-### Step 1: Outline use cases, constraints, and assumptions
+### Etape 1 : Dresser les cas d'usage, les contraintes et les hypothèses
 
-Gather requirements and scope the problem.  Ask questions to clarify use cases and constraints.  Discuss assumptions.
+Recueillez les besoins et cadrez le problème. Posez des questions pour clarifier les cas d'usage et les contraintes. Discutez des hypothèses.
 
-* Who is going to use it?
-* How are they going to use it?
-* How many users are there?
-* What does the system do?
-* What are the inputs and outputs of the system?
-* How much data do we expect to handle?
-* How many requests per second do we expect?
-* What is the expected read to write ratio?
+* Qui vont l'utiliser?
+* Comment vont-ils l'utiliser?
+* Combien y aura-t-il d'utilisateurs?
+* Que fait le système?
+* Quelles sont les entrées-sorties du système?
+* Quelle est la quantité de données qu'on s'attend à traiter?
+* Combien de requêtes par seconde qu'on s'attend à avoir?
+* Quel est le ratio lecture/écriture qu'on s'attend à avoir?
 
-### Step 2: Create a high level design
+### Etape 2: Créer une conception de haut niveau
 
-Outline a high level design with all important components.
+Faites une ébauche de conception de haut niveau avec tous les composants importants.
 
-* Sketch the main components and connections
-* Justify your ideas
+* Esquissez les composants principaux et leurs connexions
+* Justifiez vos idées
 
-### Step 3: Design core components
+### Etape 3: Concevoir les composants essentiels
 
-Dive into details for each core component.  For example, if you were asked to [design a url shortening service](solutions/system_design/pastebin/README.md), discuss:
+Entrez dans les détails de chaque composant essentiel. Par exemple, si on vous demande de [concevoir un service de raccourcissement d'URL](solutions/system_design/pastebin/README.md), discutez de : 
 
-* Generating and storing a hash of the full url
-    * [MD5](solutions/system_design/pastebin/README.md) and [Base62](solutions/system_design/pastebin/README.md)
-    * Hash collisions
-    * SQL or NoSQL
-    * Database schema
-* Translating a hashed url to the full url
-    * Database lookup
-* API and object-oriented design
+* Générer et conserver un hachage de l'URL complète
+    * [MD5](solutions/system_design/pastebin/README.md) et [Base62](solutions/system_design/pastebin/README.md)
+    * Collisions de hachage
+    * SQL ou NoSQL
+    * Schéma de base de données
+* Traduire l'URL de hachage en URL complète
+    * Recherche en base de données
+* API et conception orientée objet
 
-### Step 4: Scale the design
+### Etape 4: Mettre à l'echelle la conception
 
-Identify and address bottlenecks, given the constraints.  For example, do you need the following to address scalability issues?
+Etant donné les contraintes, identifiez et éliminez les goulets d'étranglement. Par exemple pour régler des problèmes de *scalabilité*, avez-vous besoin de?
 
-* Load balancer
-* Horizontal scaling
-* Caching
-* Database sharding
+* Répartiteur de charge
+* Mise à l'echelle horizontale
+* Mise en cache
+* Eclatement de base de données (*Database sharding*)
 
-Discuss potential solutions and trade-offs.  Everything is a trade-off.  Address bottlenecks using [principles of scalable system design](#index-of-system-design-topics).
+Discutez des solutions potentielles et des compromis. Toute chose est un compromis. Réglez les goulets d'étranglement en utilisant [les principes de conception de systèmes à grande échelle](#index-of-system-design-topics).
 
-### Back-of-the-envelope calculations
+### Calculs de coin de table
 
-You might be asked to do some estimates by hand.  Refer to the [Appendix](#appendix) for the following resources:
+Vous serez peut-être amené à donner des estimations à la main. Référez vous à l'[Appendice](#appendix) pour les ressources suivantes :
 
-* [Use back of the envelope calculations](http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html)
-* [Powers of two table](#powers-of-two-table)
-* [Latency numbers every programmer should know](#latency-numbers-every-programmer-should-know)
+* [Utiliser des calculs de coin de table](http://highscalability.com/blog/2011/1/26/google-pro-tip-use-back-of-the-envelope-calculations-to-choo.html)
+* [Tableau Puissance de deux](#powers-of-two-table)
+* [Les chiffres de latence que chaque programmeur devrait connaître](#latency-numbers-every-programmer-should-know)
 
-### Source(s) and further reading
+### Source(s) et lecture supplémentaires
 
-Check out the following links to get a better idea of what to expect:
+Consultez les liens suivants pour avoir une meilleure idée de ce qui est attendu :
 
-* [How to ace a systems design interview](https://www.palantir.com/2011/10/how-to-rock-a-systems-design-interview/)
-* [The system design interview](http://www.hiredintech.com/system-design)
-* [Intro to Architecture and Systems Design Interviews](https://www.youtube.com/watch?v=ZgdS0EUmn70)
+* [Comment réussir avec brio un entretien de conception de système](https://www.palantir.com/2011/10/how-to-rock-a-systems-design-interview/)
+* [L'entretien de conception de système](http://www.hiredintech.com/system-design)
+* [Introduction aux entretiens sur l'architecture et la conception de systèmes](https://www.youtube.com/watch?v=ZgdS0EUmn70)
 
 ## System design interview questions with solutions
 
