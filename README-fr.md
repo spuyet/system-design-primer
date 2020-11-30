@@ -280,69 +280,69 @@ Consultez les liens suivants pour avoir une meilleure idée de ce qui est attend
 * [L'entretien de conception de système](http://www.hiredintech.com/system-design)
 * [Introduction aux entretiens sur l'architecture et la conception de systèmes](https://www.youtube.com/watch?v=ZgdS0EUmn70)
 
-## System design interview questions with solutions
+## Questions d'entretien sur la conception de système avec solutions
 
-> Common system design interview questions with sample discussions, code, and diagrams.
+> Questions d'entretien courantes sur la conception de système avec des exemples de discussions, de code et de diagrammes.
 >
-> Solutions linked to content in the `solutions/` folder.
+> Les solutions se trouvent dans le répertoire `solutions/`.
 
 | Question | |
 |---|---|
-| Design Pastebin.com (or Bit.ly) | [Solution](solutions/system_design/pastebin/README.md) |
-| Design the Twitter timeline and search (or Facebook feed and search) | [Solution](solutions/system_design/twitter/README.md) |
-| Design a web crawler | [Solution](solutions/system_design/web_crawler/README.md) |
-| Design Mint.com | [Solution](solutions/system_design/mint/README.md) |
-| Design the data structures for a social network | [Solution](solutions/system_design/social_graph/README.md) |
-| Design a key-value store for a search engine | [Solution](solutions/system_design/query_cache/README.md) |
-| Design Amazon's sales ranking by category feature | [Solution](solutions/system_design/sales_rank/README.md) |
-| Design a system that scales to millions of users on AWS | [Solution](solutions/system_design/scaling_aws/README.md) |
-| Add a system design question | [Contribute](#contributing) |
+| Concevoir Pastebin.com (ou Bit.ly) | [Solution](solutions/system_design/pastebin/README.md) |
+| Concevoir la *timeline* et la recherche de Twitter (ou le fil d'activité et la recherche de Facebook) | [Solution](solutions/system_design/twitter/README.md) |
+| Concevoir un *crawler Web* | [Solution](solutions/system_design/web_crawler/README.md) |
+| Concevoir Mint.com | [Solution](solutions/system_design/mint/README.md) |
+| Concevoir la structure de données d'un réseau social | [Solution](solutions/system_design/social_graph/README.md) |
+| Concevoir un magasin de clés-valeurs d'un moteur de recherche | [Solution](solutions/system_design/query_cache/README.md) |
+| Concevoir le classement des ventes par catégorie de Amazon | [Solution](solutions/system_design/sales_rank/README.md) |
+| Concevoir un système qui peut monter à des millions d'utilisateurs sur AWS | [Solution](solutions/system_design/scaling_aws/README.md) |
+| Ajouter une question de conception de système | [Contribute](#contributing) |
 
-### Design Pastebin.com (or Bit.ly)
+### Concevoir Pastebin.com (ou Bit.ly)
 
-[View exercise and solution](solutions/system_design/pastebin/README.md)
+[Voir l'exercice et la solution](solutions/system_design/pastebin/README.md)
 
 ![Imgur](http://i.imgur.com/4edXG0T.png)
 
-### Design the Twitter timeline and search (or Facebook feed and search)
+### Concevoir la *timeline* et la recherche de Twitter (ou le fil d'activité et la recherche de Facebook)
 
-[View exercise and solution](solutions/system_design/twitter/README.md)
+[Voir l'exercice et la solution](solutions/system_design/twitter/README.md)
 
 ![Imgur](http://i.imgur.com/jrUBAF7.png)
 
-### Design a web crawler
+### Concevoir un *crawler Web*
 
-[View exercise and solution](solutions/system_design/web_crawler/README.md)
+[Voir l'exercice et la solution](solutions/system_design/web_crawler/README.md)
 
 ![Imgur](http://i.imgur.com/bWxPtQA.png)
 
-### Design Mint.com
+### Concevoir Mint.com
 
-[View exercise and solution](solutions/system_design/mint/README.md)
+[Voir l'exercice et la solution](solutions/system_design/mint/README.md)
 
 ![Imgur](http://i.imgur.com/V5q57vU.png)
 
-### Design the data structures for a social network
+### Concevoir la structure de données d'un réseau social
 
-[View exercise and solution](solutions/system_design/social_graph/README.md)
+[Voir l'exercice et la solution](solutions/system_design/social_graph/README.md)
 
 ![Imgur](http://i.imgur.com/cdCv5g7.png)
 
-### Design a key-value store for a search engine
+### Concevoir un magasin de clés-valeurs d'un moteur de recherche
 
-[View exercise and solution](solutions/system_design/query_cache/README.md)
+[Voir l'exercice et la solution](solutions/system_design/query_cache/README.md)
 
 ![Imgur](http://i.imgur.com/4j99mhe.png)
 
-### Design Amazon's sales ranking by category feature
+### Concevoir le classement des ventes par catégorie d'Amazon
 
-[View exercise and solution](solutions/system_design/sales_rank/README.md)
+[Voir l'exercice et la solution](solutions/system_design/sales_rank/README.md)
 
 ![Imgur](http://i.imgur.com/MzExP06.png)
 
-### Design a system that scales to millions of users on AWS
+### Concevoir un système qui peut monter à des millions d'utilisateurs sur AWS
 
-[View exercise and solution](solutions/system_design/scaling_aws/README.md)
+[Voir l'exercice et la solution](solutions/system_design/scaling_aws/README.md)
 
 ![Imgur](http://i.imgur.com/jj3A5N8.png)
 
