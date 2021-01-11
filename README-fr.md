@@ -280,7 +280,7 @@ Consultez les liens suivants pour avoir une meilleure idée de ce qui est attend
 * [L'entretien de conception de système](http://www.hiredintech.com/system-design)
 * [Introduction aux entretiens sur l'architecture et la conception de systèmes](https://www.youtube.com/watch?v=ZgdS0EUmn70)
 
-## Questions d'entretien sur la conception de système avec solutions
+## Questions et solutions sur la conception de système
 
 > Questions d'entretien courantes sur la conception de système avec des exemples de discussions, de code et de diagrammes.
 >
