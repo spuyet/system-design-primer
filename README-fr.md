@@ -296,7 +296,8 @@ Consultez les liens suivants pour avoir une meilleure idée de ce qui est attend
 | Concevoir un tableau associatif pour un moteur de recherche | [Solution](solutions/system_design/query_cache/README.md) |
 
 | Concevoir le classement des ventes par catégorie de Amazon | [Solution](solutions/system_design/sales_rank/README.md) |
-| Concevoir un système qui peut monter à des millions d'utilisateurs sur AWS | [Solution](solutions/system_design/scaling_aws/README.md) |
+| Concevoir un système qui peut supporter des millions d'utilisateurs sur AWS | [Solution](solutions/system_design/scaling_aws/README.md) |
+
 | Ajouter une question de conception de système | [Contribute](#contributing) |
 
 ### Concevoir Pastebin.com (ou Bit.ly)
