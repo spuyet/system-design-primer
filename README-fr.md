@@ -282,7 +282,7 @@ Consultez les liens suivants pour avoir une meilleure idée de ce qui est attend
 
 ## Questions et solutions sur la conception de système
 
-> Questions d'entretien courantes sur la conception de système avec des exemples de discussions, de code et de diagrammes.
+> Questions fréquentes sur la conception de système avec des exemples de discussions, de code et de diagrammes.
 >
 > Les solutions se trouvent dans le répertoire `solutions/`.
 
