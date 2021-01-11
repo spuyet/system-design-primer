@@ -343,7 +343,8 @@ Consultez les liens suivants pour avoir une meilleure idée de ce qui est attend
 
 ![Imgur](http://i.imgur.com/MzExP06.png)
 
-### Concevoir un système qui peut monter à des millions d'utilisateurs sur AWS
+### Concevoir un système qui peut supporter des millions d'utilisateurs sur AWS
+
 
 [Voir l'exercice et la solution](solutions/system_design/scaling_aws/README.md)
 
