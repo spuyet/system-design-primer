@@ -330,7 +330,8 @@ Consultez les liens suivants pour avoir une meilleure idée de ce qui est attend
 
 ![Imgur](http://i.imgur.com/cdCv5g7.png)
 
-### Concevoir un magasin de clés-valeurs d'un moteur de recherche
+### Concevoir un tableau associatif pour un moteur de recherche
+
 
 [Voir l'exercice et la solution](solutions/system_design/query_cache/README.md)
 
