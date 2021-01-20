@@ -231,7 +231,8 @@ Recueillez les besoins et cadrez le problème. Posez des questions pour clarifie
 * Que fait le système?
 * Quelles sont les entrées-sorties du système?
 * Quelle est la quantité de données qu'on s'attend à traiter?
-* Combien de requêtes par seconde qu'on s'attend à avoir?
+* Combien de requêtes par seconde attendues ?
+
 * Quel est le ratio lecture/écriture qu'on s'attend à avoir?
 
 ### Etape 2: Créer une conception de haut niveau
