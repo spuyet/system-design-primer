@@ -233,7 +233,8 @@ Recueillez les besoins et cadrez le problème. Posez des questions pour clarifie
 * Quelle est la quantité de données qu'on s'attend à traiter?
 * Combien de requêtes par seconde attendues ?
 
-* Quel est le ratio lecture/écriture qu'on s'attend à avoir?
+* Quel est le ratio lecture/écriture qu'on attendu ?
+
 
 ### Etape 2: Créer une conception de haut niveau
 
