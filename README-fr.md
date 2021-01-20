@@ -256,7 +256,8 @@ Entrez dans les détails de chaque composant essentiel. Par exemple, si on vous 
     * Recherche en base de données
 * API et conception orientée objet
 
-### Etape 4: Mettre à l'echelle la conception
+### Etape 4: Mise à l'echelle la conception
+
 
 Etant donné les contraintes, identifiez et éliminez les goulets d'étranglement. Par exemple pour régler des problèmes de *scalabilité*, avez-vous besoin de?
 
