@@ -196,7 +196,8 @@ Les questions auxquelles il faut s'attendre dépendent de plusieurs variables te
 
 On s'attend à ce que les candidats plus expérimentés aient une plus grande connaissance sur la conception de système, d'autant plus s'ils ont le rôle d'architecte ou team lead. Il est fort probable que les plus grandes entreprises technologiques fassent passer un ou plusieurs tours d'entretiens sur la conception de système.
 
-Commencez par avoir une approche générale qui couvre un large spectre avant d'approfondir sur quelques domaines. Ça aide d'avoir un peu de connaissance sur les différents sujets clés de conception de système. Vous pouvez ajuster ce guide à votre préparation en se basant sur votre chronologie d'entretien, votre expérience, le(s) poste(s) que vous visez et dans quelles entreprises.
+Commencez par avoir une approche générale qui couvre un large spectre avant d'approfondir sur certains domaines. Ça aide d'avoir un peu de connaissance sur les différents sujets clés de conception de système. Vous pouvez ajuster ce guide à votre préparation en se basant sur votre chronologie d'entretien, votre expérience, le(s) poste(s) que vous visez et dans quelles entreprises.
+
 
 * **Préparation courte** - Viser **large** sur les sujets de conception de système. Pratiquer en résolvant **quelques** questions d'entretien.
 * **Préparation moyenne** - Viser **large** et **approfondir un peu** sur les sujets de conception de système. Pratiquer en résolvant **beaucoup** de questions d'entretien.
