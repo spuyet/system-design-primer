@@ -224,7 +224,8 @@ Vous pouvez utiliser les étapes suivantes pour mener la discussion. Pour vous h
 
 Recueillez les besoins et cadrez le problème. Posez des questions pour clarifier les cas d'usage et les contraintes. Discutez des hypothèses.
 
-* Qui vont l'utiliser?
+* Qui va l'utiliser?
+
 * Comment vont-ils l'utiliser?
 * Combien y aura-t-il d'utilisateurs?
 * Que fait le système?
