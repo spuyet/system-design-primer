@@ -218,7 +218,8 @@ Commencez par avoir une approche générale qui couvre un large spectre avant d'
 
 L'entretien sur la conception de système est une **conversation ouverte**. On attend de vous que vous la meniez.
 
-Vous pouvez utiliser les étapes suivantes pour mener la discussion. Pour vous habituer au processus et vous y imprégner, pratiquez les [Questions d'entretien sur la conception de système avec solutions](#system-design-interview-questions-with-solutions) comme suit.
+Vous pouvez utiliser les étapes suivantes pour mener la discussion. Pour vous habituer au processus et vous en imprégner, pratiquez les [Questions d'entretien sur la conception de système avec solutions](#system-design-interview-questions-with-solutions) comme suit.
+
 
 ### Etape 1 : Dresser les cas d'usage, les contraintes et les hypothèses
 
