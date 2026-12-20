@@ -356,64 +356,64 @@ Consultez les liens suivants pour avoir une meilleure idée de ce qui est attend
 
 ![Imgur](http://i.imgur.com/jj3A5N8.png)
 
-## Object-oriented design interview questions with solutions
-
-> Common object-oriented design interview questions with sample discussions, code, and diagrams.
+## Questions d’entretien sur la conception orientée objet avec leurs solutions.
+  
+> Questions courantes d'entretien sur le design orientée objet avec des exemples de discussions, du code et des diagrammes.
 >
-> Solutions linked to content in the `solutions/` folder.
+> Les solutions sont liées au contenu dans le dossier `solutions/`.
 
->**Note: This section is under development**
+>**Note: Cette section est en cours de développement**
 
 | Question | |
 |---|---|
-| Design a hash map | [Solution](solutions/object_oriented_design/hash_table/hash_map.ipynb)  |
-| Design a least recently used cache | [Solution](solutions/object_oriented_design/lru_cache/lru_cache.ipynb)  |
-| Design a call center | [Solution](solutions/object_oriented_design/call_center/call_center.ipynb)  |
-| Design a deck of cards | [Solution](solutions/object_oriented_design/deck_of_cards/deck_of_cards.ipynb)  |
-| Design a parking lot | [Solution](solutions/object_oriented_design/parking_lot/parking_lot.ipynb)  |
-| Design a chat server | [Solution](solutions/object_oriented_design/online_chat/online_chat.ipynb)  |
-| Design a circular array | [Contribute](#contributing)  |
-| Add an object-oriented design question | [Contribute](#contributing) |
+| Concevoir une table de hachage | [Solution](solutions/object_oriented_design/hash_table/hash_map.ipynb)  |
+| Concevoir un cache basé sur le principe du moins récemment utilisé | [Solution](solutions/object_oriented_design/lru_cache/lru_cache.ipynb)  |
+| Concevoir un centre d'appels | [Solution](solutions/object_oriented_design/call_center/call_center.ipynb)  |
+| Concevoir un jeu de cartes | [Solution](solutions/object_oriented_design/deck_of_cards/deck_of_cards.ipynb)  |
+| Concevoir un parking | [Solution](solutions/object_oriented_design/parking_lot/parking_lot.ipynb)  |
+| Concevoir un serveur de messagerie instantanée  | [Solution](solutions/object_oriented_design/online_chat/online_chat.ipynb)  |
+| Concevoir un tableau circulaire | [Contribuer](#contributing)  |
+| Ajouté une question de conception orientée objet | [Contribuer](#contributing) |
+ 
+## Sujets de conception de systèmes : commencez ici.
 
-## System design topics: start here
+Débutant en conception de systèmes?
 
-New to system design?
+Premièrement, vous aurez besoin d'une compréhension de base des principes courants : apprendre ce qu'ils sont, comment ils sont utilisés, ainsi que leurs avantages et leurs inconvénients.
 
-First, you'll need a basic understanding of common principles, learning about what they are, how they are used, and their pros and cons.
+### Étape 1: Revoir le cours vidéo sur la scalabilité
 
-### Step 1: Review the scalability video lecture
+[Cours sur la scalabilité à Harvard](https://www.youtube.com/watch?v=-W9F__D3oY4)
 
-[Scalability Lecture at Harvard](https://www.youtube.com/watch?v=-W9F__D3oY4)
+* Sujets couverts:
+    * Mise à l'échelle vertical 
+    * Mise à l'échelle horizontale
+    * Mise en cache
+    * Équilibrage de charge
+    * Reproduction de la base de données 
+    * Partitionnement de la base de données 
 
-* Topics covered:
-    * Vertical scaling
-    * Horizontal scaling
-    * Caching
-    * Load balancing
-    * Database replication
-    * Database partitioning
+### Étape 2: Revoir l'article sur la scalabilité.
 
-### Step 2: Review the scalability article
+[Scalabilité](http://www.lecloud.net/tagged/scalability/chrono)
 
-[Scalability](http://www.lecloud.net/tagged/scalability/chrono)
-
-* Topics covered:
+* Sujets couverts:
     * [Clones](http://www.lecloud.net/post/7295452622/scalability-for-dummies-part-1-clones)
-    * [Databases](http://www.lecloud.net/post/7994751381/scalability-for-dummies-part-2-database)
+    * [Bases de données](http://www.lecloud.net/post/7994751381/scalability-for-dummies-part-2-database)
     * [Caches](http://www.lecloud.net/post/9246290032/scalability-for-dummies-part-3-cache)
-    * [Asynchronism](http://www.lecloud.net/post/9699762917/scalability-for-dummies-part-4-asynchronism)
+    * [Asynchronisme](http://www.lecloud.net/post/9699762917/scalability-for-dummies-part-4-asynchronism)
 
-### Next steps
+### Prochaines étapes
 
-Next, we'll look at high-level trade-offs:
+Ensuite, nous allons examiner les compromis à haut niveau:
 
-* **Performance** vs **scalability**
-* **Latency** vs **throughput**
-* **Availability** vs **consistency**
+* **Performance** vs **Scalabilité**
+* **Latence** vs **Débit**
+* **Disponibilité** vs **Cohérence**
 
-Keep in mind that **everything is a trade-off**.
+N'oubliez pas que **tout est un compromis**.
 
-Then we'll dive into more specific topics such as DNS, CDNs, and load balancers.
+Ensuite, nous approfondirons des sujets plus spécifiques tels que le DNS, les CDN et les répartiteurs de charge.
 
 ## Performance vs scalability
 
